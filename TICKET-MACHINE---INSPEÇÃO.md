@@ -17,6 +17,7 @@ sua operação.
 | Cliente | Usuário da máquina de vender bilhetes. |
 
 1.2 Diagrama dos Casos de Uso  
+![Diagrama dos Casos de Uso](Source-Code-Inspection/Wiki/Diagrama dos Casos de Uso.PNG)
 
 1.3 Especificação dos Casos de Uso  
 
