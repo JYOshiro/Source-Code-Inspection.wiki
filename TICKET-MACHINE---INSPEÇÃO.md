@@ -102,6 +102,7 @@ sua operação.
 
 1.4 Protótipos  
 1.4.1 Tela principal
+![Diagrama dos Casos de Uso](https://github.com/JYOshiro/Source-Code-Inspection/blob/master/Wiki/sistema.PNG)
 
 2 Projeto Orientado a Objetos  
 2.1 Diagrama de Classes Principal
