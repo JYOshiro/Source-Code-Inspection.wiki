@@ -116,7 +116,10 @@ sua operação.
 ![Diagrama dos Casos de Uso](https://github.com/JYOshiro/Source-Code-Inspection/blob/master/Wiki/Inserir.PNG)
 
 2.4 Diagrama de Seqüência – Solicitar bilhete  
+![Diagrama dos Casos de Uso](https://github.com/JYOshiro/Source-Code-Inspection/blob/master/Wiki/solicitar.PNG)
+
 2.5 Diagrama de Seqüência – Solicitar troco  
+![Diagrama dos Casos de Uso](https://github.com/JYOshiro/Source-Code-Inspection/blob/master/Wiki/troco.PNG)
 
 É importante salientar que estes diagramas representam apenas o fluxo principal dos casos
 de uso.  
