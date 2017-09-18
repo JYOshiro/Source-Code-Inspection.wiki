@@ -1,5 +1,3 @@
-![TEste](https://github.com/JYOshiro/Source-Code-Inspection/blob/master/Wiki/Chrysanthemum.jpg)
-
 TICKET MACHINE - INSPEÇÃO  
 PROF. CALEBE DE PAULA BIANCHINI  
 DATA DE ENTREGA: ---  
@@ -17,7 +15,7 @@ sua operação.
 | Cliente | Usuário da máquina de vender bilhetes. |
 
 1.2 Diagrama dos Casos de Uso  
-![Diagrama dos Casos de Uso](Source-Code-Inspection/Wiki/Diagrama dos Casos de Uso.PNG)
+![Diagrama dos Casos de Uso](https://github.com/JYOshiro/Source-Code-Inspection/blob/master/Wiki/Diagrama.PNG)
 
 1.3 Especificação dos Casos de Uso  
 
