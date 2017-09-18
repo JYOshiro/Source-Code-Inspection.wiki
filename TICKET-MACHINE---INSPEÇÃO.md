@@ -1,4 +1,4 @@
-![TEste](https://github.com/JYOshiro/Source-Code-Inspection/blob/master/wiki/img)
+![TEste](https://github.com/JYOshiro/Source-Code-Inspection/blob/master/Wiki/Chrysanthemum.jpg)
 
 TICKET MACHINE - INSPEÇÃO  
 PROF. CALEBE DE PAULA BIANCHINI  
