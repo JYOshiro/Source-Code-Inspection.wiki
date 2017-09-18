@@ -101,15 +101,20 @@ sua operação.
 | | 3. O sistema informa o saldo atual. Caso de Uso é encerrado. |
 
 1.4 Protótipos  
-1.4.1 Tela principal
+1.4.1 Tela principal  
 ![Diagrama dos Casos de Uso](https://github.com/JYOshiro/Source-Code-Inspection/blob/master/Wiki/sistema.PNG)
 
 2 Projeto Orientado a Objetos  
-2.1 Diagrama de Classes Principal
+2.1 Diagrama de Classes Principal  
+![Diagrama dos Casos de Uso](https://github.com/JYOshiro/Source-Code-Inspection/blob/master/Wiki/principal.PNG)
+
 
 2.2 Diagrama de Classes de interação  
+![Diagrama dos Casos de Uso](https://github.com/JYOshiro/Source-Code-Inspection/blob/master/Wiki/interação.PNG)
 
 2.3 Diagrama de Seqüência – Inserir dinheiro  
+![Diagrama dos Casos de Uso](https://github.com/JYOshiro/Source-Code-Inspection/blob/master/Wiki/Inserir.PNG)
+
 2.4 Diagrama de Seqüência – Solicitar bilhete  
 2.5 Diagrama de Seqüência – Solicitar troco  
 
