@@ -1,6 +1,6 @@
-TICKET MACHINE - INSPEÇÃO  
-PROF. CALEBE DE PAULA BIANCHINI  
-DATA DE ENTREGA: ---  
+<p align="center">TICKET MACHINE - INSPEÇÃO</p>  
+<p align="center">PROF. CALEBE DE PAULA BIANCHINI</p>  
+<p align="center">DATA DE ENTREGA: ---</p>  
 
 ## 1 Engenharia de Requisitos  
 As estações de trem freqüentemente fornecem máquinas de vender bilhetes que imprimem
@@ -9,17 +9,17 @@ máquinas mantêm uma soma total da quantidade de dinheiro que coletou durante t
 sua operação.  
 
 
-### 1.1 Catálogo dos Atores
+### _1.1 Catálogo dos Atores_  
 
 | Ator | Descrição |
 | --- | --- |
 | Cliente | Usuário da máquina de vender bilhetes. |
 
 
-### 1.2 Diagrama dos Casos de Uso  
+### _1.2 Diagrama dos Casos de Uso_  
 ![Diagrama dos Casos de Uso](https://github.com/JYOshiro/Source-Code-Inspection/blob/master/Wiki/Diagrama.PNG)
 
-### 1.3 Especificação dos Casos de Uso  
+### _1.3 Especificação dos Casos de Uso_  
 
 **1.3.1 CSU01 – Inserir dinheiro**  
 
@@ -102,7 +102,7 @@ sua operação.
 | | 3. O Sistema zera o valor do saldo |
 | | 3. O sistema informa o saldo atual. Caso de Uso é encerrado. |
 
-### 1.4 Protótipos  
+### _1.4 Protótipos_  
 
 **1.4.1 Tela principal**  
 ![Diagrama dos Casos de Uso](https://github.com/JYOshiro/Source-Code-Inspection/blob/master/Wiki/sistema.PNG)
