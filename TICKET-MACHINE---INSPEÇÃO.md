@@ -27,7 +27,7 @@ sua operação.
 | --- | --- |
 | Nome | Inserir dinheiro |
 | Atores | Cliente |
-| Sumário | Uma quantia de dinheiro é inserida na máquina. É importante ressaltar que essa quantia sempre é representada por uma única nota de papel-moeda |
+| Sumário | Uma quantia de dinheiro é inserida na máquina. Esta quantia é no mínimo 2 e não possui valor máximo. É importante ressaltar que essa quantia sempre é representada por uma única nota de papel-moeda |
 | Complexidade | Médio |
 | Regras de Negócio | N/D |
 | Pré-condições |  N/D |
