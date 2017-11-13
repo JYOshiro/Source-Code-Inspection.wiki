@@ -31,7 +31,7 @@ sua operação.
 | Complexidade | Médio |
 | Regras de Negócio | N/D |
 | Pré-condições |  N/D |
-| Pós-condição | O valor inserido é adicionado ao saldo total disponível. |
+| Pós-condição | O valor inserido é adicionado ao saldo total disponível desta sessão. A máquina não possui processo de login, portanto, não possui histórico de saldo. |
 | Pontos de Inclusão |  N/D |
 | Pontos de Extensão |  N/D |
 
