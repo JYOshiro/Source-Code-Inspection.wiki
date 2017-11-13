@@ -105,7 +105,7 @@ sua operação.
 ### _1.4 Protótipos_  
 
 **1.4.1 Tela principal**  
-![Diagrama dos Casos de Uso](https://github.com/JYOshiro/Source-Code-Inspection/blob/master/Wiki/sistema.PNG)
+![Diagrama dos Casos de Uso](https://github.com/JYOshiro/Source-Code-Inspection/blob/master/Wiki/sistema2.PNG)
 
 ### 2 Projeto Orientado a Objetos  
 
